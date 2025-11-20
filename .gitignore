@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+
+# Playwright
+playwright-report/
+test-results/
+.playwright/
+
+# Screenshots y Videos
+screenshots/
+videos/
+
+# Reportes
+reports/
+*.html
+*.json
+*.xml
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporal
+tmp/
+temp/
